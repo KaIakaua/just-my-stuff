@@ -1,4 +1,4 @@
-var API_BASE = window.API_BASE || "http://localhost:3000";
+var API_BASE = "https://api-memory-y46i.onrender.com";
 
 // --- 1. SEND A MESSAGE ---
 const msgBtn = document.querySelector(".msg-submit");
