@@ -479,7 +479,9 @@ header {
 .action-box {
     flex-shrink: 0;
     width: 800px;
-    height: 150px;
+    min-height: 150px;
+    height: auto;
+    padding: 15px 20px;
     display: flex;
     justify-content: space-around;
     align-items: center;
@@ -487,6 +489,15 @@ header {
     border-radius: 10px;
     color: white;
     font-size: 18px;
+}
+
+.message-system {
+    width: 100%;
+    max-width: 100%;
+    margin: 0 auto;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
 }
 
 .action-text {
@@ -517,14 +528,6 @@ header {
     line-height: 40px;
 }
 
-.message-system {
-    max-width: 100%;
-    margin: 40px auto;
-    display: flex;
-    flex-direction: column;
-    align-items: center;
-}
-
 .message-input-area {
     display: flex;
     align-items: center;
@@ -541,17 +544,6 @@ header {
     justify-content: flex-end;
     height: 60px;
     width: 100%;
-}
-
-#msg-input {
-    width: 100%;
-    height: 50px;
-    padding: 10px;
-    font-size: 16px;
-    border: 2px solid #000;
-    font-family: monospace;
-    border-radius: 5px;
-    resize: none;
 }
 
 .msg-submit {

@@ -1,5 +1,7 @@
-var API_BASE = "https://api-memory-y46i.onrender.com";
-
+var API_BASE = (window.location.hostname === "127.0.0.1" || window.location.hostname === "localhost")
+    ? "http://localhost:3000"
+    : "https://api-memory-y46i.onrender.com";
+    
 let canvas = document.getElementById("drawboxcanvas");
 let context;
 let restore_array = [];
