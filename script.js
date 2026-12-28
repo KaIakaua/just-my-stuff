@@ -122,4 +122,14 @@ gripImage.addEventListener("click", () => {
     }, resetDuration)
 })
 
+// --- RENDER KEEP-ALIVE ---
+function keepAlive() {
+    const API_URL = "https://api-memory-y46i.onrender.com/";
+    
+    fetch(API_URL)
+        .then(() => console.log("Server Waked Up!"))
+        .catch(err => console.log("Server sleep check:", err));
+}
 
+keepAlive();
+setInterval(keepAlive, 600000);
