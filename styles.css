@@ -754,3 +754,174 @@ header, footer {
         filter: hue-rotate(180deg);
     }
 }
+
+
+
+/*RESPONSIVE*/ 
+
+
+/* --- TABLET / SMALL LAPTOP --- */
+@media (max-width: 1200px) {
+    .top-center-box {
+        width: 100%;
+        padding: 0 20px;
+    }
+
+    .mid-bot {
+        flex-direction: column;
+        padding: 60px 20px;
+    }
+
+    .action-box {
+        width: 100%;
+        max-width: 700px;
+    }
+}
+
+/* --- MOBILE PHONES --- */
+@media (max-width: 768px) {
+    .navbar {
+        position: relative;
+    }
+
+    .center-box-logo {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 10px;
+    }
+
+    .navbar ul {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 12px;
+    }
+
+    .title-page {
+        font-size: 24px;
+    }
+
+    header {
+        height: auto;
+        padding: 20px 16px 40px 16px;
+    }
+
+    .bot-center-box {
+        flex-direction: column;
+        text-align: center;
+        gap: 20px;
+    }
+
+    .text-box {
+        align-items: center;
+        max-width: 100%;
+    }
+
+    .text-box-top {
+        font-size: 32px;
+    }
+
+    .imagetext {
+        width: 100%;
+        max-width: 340px;
+        height: 190px;
+        margin-top: 10px;
+    }
+
+    .imagetext:hover {
+        transform: none;
+    }
+
+    .mid-top {
+        padding: 50px 16px;
+        background-attachment: scroll; 
+    }
+
+    .containers {
+        flex-direction: column;
+        align-items: center;
+        transform: none;
+        gap: 24px;
+        margin: 16px 0 40px 0;
+    }
+
+    .link-column {
+        flex-direction: row;
+        justify-content: center;
+        gap: 20px;
+    }
+
+    .containers img {
+        width: 130px;
+        height: 130px;
+    }
+
+    .mid-mid {
+        padding: 40px 20px;
+    }
+
+    .mid-mid div {
+        transform: none;
+    }
+
+    .quote {
+        font-size: 24px;
+        text-align: center;
+    }
+
+    .quote-name {
+        font-size: 18px;
+        justify-content: center;
+    }
+
+    .mid-bot {
+        background-attachment: scroll;
+        padding: 50px 16px;
+    }
+
+    .drawbox {
+        width: 100%;
+        max-width: 100%;
+    }
+
+    .drawbox canvas {
+        width: 100%;
+        max-width: 500px;
+        height: auto;
+        touch-action: none;
+    }
+
+    .drawbox-buttons {
+        flex-wrap: wrap;
+    }
+
+    .action-box {
+        width: 100%;
+        flex-direction: column;
+        gap: 15px;
+        padding: 16px;
+    }
+
+    .action-text {
+        min-width: 0;
+        width: 100%;
+    }
+
+    .action-text-top {
+        font-size: 32px;
+        line-height: 36px;
+    }
+
+    #grip {
+        height: auto;
+    }
+
+    #grip img {
+        max-width: 100%;
+        height: auto;
+    }
+    .image {
+        width: 100%;
+        display: flex;
+        justify-content: center;
+    }
+}

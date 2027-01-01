@@ -6,6 +6,28 @@
     <title>Love letters</title>
     <meta name="referrer" content="no-referrer">
     <style>
+        @media (max-width: 600px) {
+            .message-display {
+                grid-template-columns: 1fr;
+            }
+            .anon-post {
+                width: 100%;
+                max-width: 100%;
+                flex: none;
+            }
+            #modal-content {
+                padding: 20px;
+            }
+            #modal-body {
+                font-size: 20px;
+            }
+            #home-button {
+                width: 44px;
+                height: 44px;
+                top: 10px;
+                left: 10px;
+            }
+        }
         body {
             background-image: url(Background.gif);
             background-size: cover;

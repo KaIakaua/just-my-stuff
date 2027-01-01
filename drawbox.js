@@ -39,11 +39,13 @@ window.Clear = function () {
 
 function getX(event) {
     const rect = canvas.getBoundingClientRect();
-    return (event.clientX || (event.targetTouches && event.targetTouches[0].clientX)) - rect.left;
+    const clientX = event.clientX !== undefined ? event.clientX : event.targetTouches[0].clientX;
+    return (clientX - rect.left) * (canvas.width / rect.width);
 }
 function getY(event) {
     const rect = canvas.getBoundingClientRect();
-    return (event.clientY || (event.targetTouches && event.targetTouches[0].clientY)) - rect.top;
+    const clientY = event.clientY !== undefined ? event.clientY : event.targetTouches[0].clientY;
+    return (clientY - rect.top) * (canvas.height / rect.height);
 }
 function start(event) {
     is_drawing = true;
